@@ -204,8 +204,8 @@ flagGroups.forEach(group => {
     flgDiv.style.position = 'relative'; // Needed for absolute txt positioning
 
     const img = document.createElement('img');
-//  img.src = `country-flags/svg/${flag.code}.svg`; // Use this if https://github.com/hampusborgos/country-flags is cloned into a subdirectory
-    img.src = `https://raw.githubusercontent.com/hampusborgos/country-flags/refs/heads/main/svg/${flag.code}.svg`;
+//  img.src = `https://raw.githubusercontent.com/hampusborgos/country-flags/refs/heads/main/svg/${flag.code}.svg`;
+    img.src = `/res/img/flags/svg/${flag.code}.svg`;
 
     const txtDiv = document.createElement('div');
     txtDiv.className = 'txt';
